@@ -1,0 +1,11 @@
+{
+  "model": "XGBoost",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "label2id": {
+    "NEG": 0,
+    "POS": 1
+  },
+  "best_neg_threshold": 0.5700000000000001,
+  "seed": 42,
+  "test_size": 0.15
+}
